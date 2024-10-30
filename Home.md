@@ -5,13 +5,12 @@ This wiki serves as a quick reference guide for troubleshooting common issues fa
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
-2. [Web Development Issues](#web-development-issues)
-3. [Mobile Development Issues](#mobile-development-issues)
-4. [APIs and Backend Issues](#apis-and-backend-issues)
-5. [Design and UI/UX Issues](#design-and-uux-issues)
-6. [Contributing](#contributing)
-7. [References](#references)
+1. [Web Development Issues](#web-development-issues)
+2. [Mobile Development Issues](#mobile-development-issues)
+3. [APIs and Backend Issues](#apis-and-backend-issues)
+4. [Design and UI/UX Issues](#design-and-uux-issues)
+5. [Contributing](#contributing)
+6. [References](#references)
 
 
 ## Web Development Issues
