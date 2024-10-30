@@ -63,8 +63,6 @@ We welcome contributions! If you encounter new issues or have solutions, please 
 
 ---
 
-## Footer
-
 © [2024] Abdul-Safai. All rights reserved.
 
 - For questions or feedback, please contact: [abdul-safai@gmail.com](mailto:your.email@example.com)
