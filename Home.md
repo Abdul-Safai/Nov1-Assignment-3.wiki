@@ -58,17 +58,16 @@ This wiki serves as a quick reference guide for troubleshooting common issues fa
 - **Causes**: Fixed widths, unimplemented media queries.
 - **Solutions**: Use relative units and implement responsive design best practices.
 
+## References
+- [MDN Web Docs](https://developer.mozilla.org/)
+- [W3Schools](https://www.w3schools.com/)
+- [Stack Overflow](https://stackoverflow.com/)
+
 ## Contribution Guidelines
 We welcome contributions! If you encounter new issues or have solutions, please consider adding them to this wiki. Follow these steps to contribute:
 1. Fork the repository.
 2. Create a new branch for your changes.
 3. Make your edits and submit a pull request.
-
-
-## References
-- [MDN Web Docs](https://developer.mozilla.org/)
-- [W3Schools](https://www.w3schools.com/)
-- [Stack Overflow](https://stackoverflow.com/)
 
 ## Credits
 
