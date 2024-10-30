@@ -64,18 +64,15 @@ We welcome contributions! If you encounter new issues or have solutions, please 
 2. Create a new branch for your changes.
 3. Make your edits and submit a pull request.
 
-## Credits
-
-- **Author**: Abdul-Safai
-
-- **Special Thanks**: 
-  - [Library/Framework Name](https://link-to-library.com) for providing excellent resources.
 
 ## References
 - [MDN Web Docs](https://developer.mozilla.org/)
 - [W3Schools](https://www.w3schools.com/)
 - [Stack Overflow](https://stackoverflow.com/)
 
+## Credits
+
+- **Author**: Abdul-Safai
 
 ## License
 
