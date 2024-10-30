@@ -70,7 +70,9 @@ We welcome contributions! If you encounter new issues or have solutions, please 
 - [Stack Overflow](https://stackoverflow.com/)
 
 
+## License
 
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
 
 ---
 
