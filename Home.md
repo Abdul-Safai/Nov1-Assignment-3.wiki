@@ -5,15 +5,13 @@ This wiki serves as a quick reference guide for troubleshooting common issues fa
 
 ## Table of Contents
 
-- [Overview](#overview)
-- [Features](#features)
-- [Wiki Structure](#wiki-structure)
-- [Getting Started](#getting-started)
-- [Contributing](#contributing)
-- [Usage](#usage)
-- [FAQs](#faqs)
-- [Contact](#contact)
-- [License](#license)
+1. [Introduction](#introduction)
+2. [Web Development Issues](#web-development-issues)
+3. [Mobile Development Issues](#mobile-development-issues)
+4. [APIs and Backend Issues](#apis-and-backend-issues)
+5. [Design and UI/UX Issues](#design-and-uux-issues)
+6. [Contributing](#contributing)
+7. [References](#references)
 
 
 ## Web Development Issues
