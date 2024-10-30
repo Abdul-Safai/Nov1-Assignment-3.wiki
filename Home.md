@@ -7,7 +7,7 @@ This wiki serves as a comprehensive resource for troubleshooting common issues e
 
 Explore the sections below to find valuable content:
 
-- [Web Development Issues](WeDevelopments.md)
+- [Web Development Issues](Developments.md)
 - [Mobile Development Issues](Mobile-Development.md)
 - [APIs and Backend Issues](APIs-and-Backend.md)
 - [Design and UI/UX Issues](Design-and-UI-UX.md)
