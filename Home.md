@@ -72,9 +72,8 @@ We welcome contributions! If you encounter new issues or have solutions, please 
 
 - **Author**: Abdul-Safai
 
-## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 ---
 
