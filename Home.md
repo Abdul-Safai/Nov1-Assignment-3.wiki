@@ -65,7 +65,7 @@ We welcome contributions! If you encounter new issues or have solutions, please 
 
 © [2024] Abdul-Safai. All rights reserved.
 
-- For questions or feedback, please contact: [abdul-safai@gmail.com](mailto:your.email@example.com)
-- Repository Link: [https://github.com/Abdul-Safai/Nov1-Assignment-3](https://github.com/username/repo-name)
+- For questions or feedback, please contact: [abdul-safai@gmail.com](mailto:abdul-safai@gmail.com)
+- Repository Link: [https://github.com/Abdul-Safai/Nov1-Assignment-3](https://github.com/Abdul-Safai/Nov1-Assignment-3)
 
 ---
