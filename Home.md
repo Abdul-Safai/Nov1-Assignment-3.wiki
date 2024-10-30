@@ -72,8 +72,9 @@ We welcome contributions! If you encounter new issues or have solutions, please 
 
 - **Author**: Abdul-Safai
 
+## License
 
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![License](https://img.shields.io/badge/license-MIT-blue)
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
 
 ---
 
