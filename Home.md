@@ -3,6 +3,19 @@
 ## Introduction
 This wiki serves as a quick reference guide for troubleshooting common issues faced in app development. Below are sections covering web development, mobile development, APIs, design issues, and contributions.
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Wiki Structure](#wiki-structure)
+- [Getting Started](#getting-started)
+- [Contributing](#contributing)
+- [Usage](#usage)
+- [FAQs](#faqs)
+- [Contact](#contact)
+- [License](#license)
+
+
 ## Web Development Issues
 ### 404 Not Found Errors
 - **Description**: Occurs when the requested URL cannot be found on the server.
